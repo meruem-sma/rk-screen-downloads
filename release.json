@@ -1,14 +1,14 @@
 {
   "version": "1.0.0-beta.1",
-  "build": "20261016.3",
+  "build": "20261127.1",
   "stage": "Beta 1",
   "signed": false,
   "installVerified": false,
   "files": {
     "setup": {
       "name": "RK-Screen-Setup-1.0.0-beta.1.exe",
-      "bytes": 112828231,
-      "sha256": "c8dd674dec3fac7a44b8ccaf1eaeb4a8190e5deddf29b26e85bc8ecb9bb9da89",
+      "bytes": 112760501,
+      "sha256": "3d04f845ec2d389e0c04260082387ce8f3b698006175a769f2d8d568395f9685",
       "url": "https://github.com/meruem-sma/rk-screen-downloads/releases/download/v1.0.0-beta.1/RK-Screen-Setup-1.0.0-beta.1.exe"
     }
   }

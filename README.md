@@ -2,17 +2,17 @@
 
 Windows için ekran paylaşımı ve kullanıcı onayıyla uzaktan destek uygulaması.
 
-**Beta 1 · 1.0.0-beta.1 · Yapı 20261016.1 · Windows x64 · Kurulum**
+**Beta 1 · 1.0.0-beta.1 · Yapı 20261127.1 · Windows x64 · Kurulum**
 
 İki bilgisayara da yeni setup’ı kurun. Bağlantı biçimi değiştiği için eski Beta 1 yapılarıyla karışık kullanım desteklenmez.
 
 **Windows 11 uyumluluk notu (6 Ekim 2026):** Mevcut Beta 1 imzasızdır. Akıllı Uygulama Denetimi uygulamanın açılmasını tamamen engelleyebilir; imzalı paket henüz yayımlanmadı. Yeniden indirme veya güvenli mod bu engeli çözmez. Windows güvenlik korumalarını açık bırakın.
 
-[Windows kurulumunu indir](https://github.com/meruem-sma/rk-screen-downloads/releases/download/v1.0.0-beta.1/RK-Screen-Setup-1.0.0-beta.1.exe) · [Sürüm notları](https://github.com/meruem-sma/rk-screen-downloads/releases/tag/v1.0.0-beta.1) · [Web sitesi](https://rkscreen.com.tr)
+[Windows kurulumunu indir](https://github.com/meruem-sma/rk-screen-downloads/releases/download/v1.0.0-beta.1/RK-Screen-Setup-1.0.0-beta.1.exe?rk=3d04f845ec2d389e) · [Sürüm notları](https://github.com/meruem-sma/rk-screen-downloads/releases/tag/v1.0.0-beta.1) · [Web sitesi](https://rkscreen.com.tr)
 
 ## Kullanım
 
-1. Releases bölümünden setup dosyasını iki Windows bilgisayarına indirin ve kurulum adımlarını tamamlayın.
+1. Releases bölümünden setup dosyasını iki Windows bilgisayarına indirin ve sihirbazda dil, lisans onayı, kurulum dizini ve masaüstü kısayolu tercihlerinizi seçip kurulumu tamamlayın.
 2. Masaüstündeki RK Screen kısayolunu açın; ekranını paylaşacak kişinin cihaz kimliğini bağlantı alanına girin.
 3. Ekranını paylaşan kişi isteği ve izinleri onayladığında oturum başlar.
 4. İşiniz bittiğinde uygulamadaki bağlantıyı bitirme düğmesini kullanın.
@@ -47,6 +47,6 @@ Bu depo yalnızca yayın dosyaları ve sürüm açıklamaları içindir. Uygulam
 
 ### Code signing policy
 
-[Kod imzalama politikası](https://github.com/meruem-sma/rk-screen/blob/main/CODE-SIGNING-POLICY.md) ve [gizlilik bilgileri](https://github.com/meruem-sma/rk-screen/blob/main/PRIVACY.md) kaynak deposundadır. 16 Ekim 2026 güncel yapı **20261016.1**; bakım sorumlusunun kararıyla ücretsiz imzasız setup dağıtımı sürer. Ücretli hizmet veya başvuru yapılmaz. Kurulum biçimini değiştirmek Windows güven değerlendirmesini kaldırmaz.
+[Kod imzalama politikası](https://github.com/meruem-sma/rk-screen/blob/main/CODE-SIGNING-POLICY.md) ve [gizlilik bilgileri](https://github.com/meruem-sma/rk-screen/blob/main/PRIVACY.md) kaynak deposundadır. Güncel yapı **20261127.1**; bakım sorumlusunun kararıyla ücretsiz imzasız setup dağıtımı sürer. Ücretli hizmet veya başvuru yapılmaz. Kurulum biçimini değiştirmek Windows güven değerlendirmesini kaldırmaz.
 
 Hata bildirirken uygulama sürümünü, Windows sürümünü ve sorunu yeniden oluşturma adımlarını yazın. Özel dosyalarınızı, cihaz kimliğinizi veya oturum bilgilerinizi herkese açık paylaşımlara eklemeyin.
